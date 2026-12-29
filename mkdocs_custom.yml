@@ -121,3 +121,7 @@ plugins:
         - 'neops-workflow-engine/docs/properties/*'
         - 'neops-workflow-engine/.properties/*'
         - 'neops-workflow-engine/.property-index/*'
+      regex:
+        # neops-core is mounted for its release notes only: the rest of that
+        # repository is internal documentation, not part of the public site.
+        - '^neops-core/(?!docs/releases/)'
