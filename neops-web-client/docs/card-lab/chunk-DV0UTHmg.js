@@ -1,0 +1,1 @@
+import{t as __esmMin}from"./main-6QKWSPA7.js";var t;var init_chunk_OPEQFALI=__esmMin((()=>{t={elem:`svg`,attrs:{xmlns:`http://www.w3.org/2000/svg`,viewBox:`0 0 32 32`,fill:`currentColor`,width:32,height:32},content:[{elem:`path`,attrs:{d:`M16,10V22h0V10m1-1H12v2h3V21H12v2h8V21H17V9Z`}}],name:`number--1`,size:32}}));init_chunk_OPEQFALI();export{t as default};

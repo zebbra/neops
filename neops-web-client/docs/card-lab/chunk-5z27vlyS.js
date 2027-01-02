@@ -1,0 +1,1 @@
+import{t as __esmMin}from"./main-6QKWSPA7.js";var t;var init_chunk_HQXOGYPZ=__esmMin((()=>{t={elem:`svg`,attrs:{xmlns:`http://www.w3.org/2000/svg`,viewBox:`0 0 32 32`,fill:`currentColor`,width:32,height:32},content:[{elem:`path`,attrs:{d:`M2 9H30V11H2z`}},{elem:`path`,attrs:{d:`M2 21H30V23H2z`}}],name:`area-range--solid`,size:32}}));init_chunk_HQXOGYPZ();export{t as default};

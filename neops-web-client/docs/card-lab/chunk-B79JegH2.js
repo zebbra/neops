@@ -1,0 +1,1 @@
+import{t as __esmMin}from"./main-6QKWSPA7.js";var t;var init_chunk_2SZDOLUA=__esmMin((()=>{t={elem:`svg`,attrs:{xmlns:`http://www.w3.org/2000/svg`,viewBox:`0 0 32 32`,fill:`currentColor`,width:32,height:32},content:[{elem:`path`,attrs:{d:`M6,30H4V2H28l-5.8,9L28,20H6Z`}}],name:`flag--filled`,size:32}}));init_chunk_2SZDOLUA();export{t as default};
